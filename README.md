@@ -1,13 +1,9 @@
 ### Hi, I'm Hasral 👋
 
-I build interfaces that feel finished, from Makassar, Indonesia.
+I build interfaces that feel complete — Indonesia.
 
-**Now:** [Dashral](https://github.com/hasral/dashral), accessible React
-components, blocks and Next.js dashboards, free and open source.
-Pro dashboards and app screens are coming soon.
-
-**Before:** WordPress themes and plugins for Indonesian publishers.
-
-**Stack:** Next.js · React · TypeScript · Tailwind CSS · PHP · WordPress
+- **Currently:** Building [Dashral](https://github.com/hasral/dashral), a free and open-source library of accessible React components, UI blocks, and Next.js dashboards (with Pro & All Access app screens available).
+- **Other:** Custom WordPress themes and plugins.
+- **Stack:** React · TypeScript · Tailwind CSS · PHP · CSS · HTML · WordPress
 
 [Website](https://hasral.com) · [X](https://x.com/hasralgana)
